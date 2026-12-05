@@ -95,10 +95,10 @@ export const brand = {
   utmSessionKey: 'fm4_utm',
   email: 'sourobhkulkorni@gmail.com',
   /** Support contact shown on the legal pages. E.164 format — used for the tel: link too. */
-  phone: '+919667953335',
-  ownerLegalName: 'Fitness Master FM4 Health solutions private limited',
+  phone: '+919767953335',
+  ownerLegalName: 'Fitness Master FM4 Health Solutions Private Limited',
   address:
-    'Wing B, Flat 1704, 17th floor Ganga Ishanya Dhankawdi Pune 411043',
+    'Plot no. 19, Kanchanganga Society Rd, opposite kalyan bhel, part 2, Bibwewadi, Pune, Maharashtra 411037',
   trustBadges: ['🔒 Razorpay Secured', 'SSL Encrypted', '100% Money Back'],
   valueBullets: [
     '2-Day Live Workshop with Sourobh Kulkorni',

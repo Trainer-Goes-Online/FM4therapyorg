@@ -11,17 +11,17 @@ export default function TermsPage() {
         <div className="container">
           <article className="legal__card">
             <h1>Terms &amp; Conditions</h1>
-            <p className="legal__lead">Welcome to Fitness Master Academy.</p>
+            <p className="legal__lead">Welcome to {brand.ownerLegalName}.</p>
             <p>By accessing and using our website and purchasing our products, you agree to comply with and be bound by the following terms and conditions. Please read them carefully.</p>
 
             <h2>1. Acceptance of Terms</h2>
-            <p>By accessing the Fitness Master Academy website, you accept and agree to be bound by these Terms and Conditions. If you do not agree, you should not use our services.</p>
+            <p>By accessing the {brand.ownerLegalName} website, you accept and agree to be bound by these Terms and Conditions. If you do not agree, you should not use our services.</p>
 
             <h2>2. Use of the Website</h2>
             <p>You agree to use the website for lawful purposes only and in a way that does not infringe the rights of, restrict, or inhibit anyone else&apos;s use and enjoyment of the website.</p>
 
             <h2>3. Intellectual Property</h2>
-            <p>All content on this website — text, graphics, logos, images, and software — is the property of Fitness Master Academy and is protected by international copyright laws. Unauthorized use is prohibited.</p>
+            <p>All content on this website — text, graphics, logos, images, and software — is the property of {brand.ownerLegalName} and is protected by international copyright laws. Unauthorized use is prohibited.</p>
 
             <h2>4. Purchase and Payment</h2>
             <p>All prices are in Indian Rupees (INR) unless otherwise stated. Payments must be made through the methods provided on our website. We reserve the right to change prices at any time without prior notice.</p>
@@ -33,7 +33,7 @@ export default function TermsPage() {
             <p>Please refer to our <a href="/refund-policy">Refund Policy</a> for full details.</p>
 
             <h2>7. Limitation of Liability</h2>
-            <p>Fitness Master Academy will not be liable for any indirect, incidental, or consequential damages arising from the use of our website or products. Our liability is limited to the purchase price of the products you have purchased.</p>
+            <p>{brand.ownerLegalName} will not be liable for any indirect, incidental, or consequential damages arising from the use of our website or products. Our liability is limited to the purchase price of the products you have purchased.</p>
 
             <h2>8. Privacy Policy</h2>
             <p>Please review our <a href="/privacy-policy">Privacy Policy</a>, which explains how we collect, use, and protect your personal information.</p>
@@ -46,12 +46,13 @@ export default function TermsPage() {
 
             <h2>11. Contact Information</h2>
             <p>
-              <strong>Fitness Master FM4 Health solutions private limited </strong><br />
+              <strong>{brand.ownerLegalName}</strong><br />
               Address: {brand.address}<br />
-              Email: <a href={`mailto:${brand.email}`}>{brand.email}</a>
+              Email: <a href={`mailto:${brand.email}`}>{brand.email}</a><br />
+              Contact: <a href={`tel:${brand.phone}`}>{brand.phone}</a>
             </p>
 
-            <p className="legal__sig">Thank you for choosing Fitness Master Academy.</p>
+            <p className="legal__sig">Thank you for choosing {brand.ownerLegalName}.</p>
           </article>
         </div>
       </section>

@@ -11,8 +11,8 @@ export default function PrivacyPolicyPage() {
         <div className="container">
           <article className="legal__card">
             <h1>Privacy &amp; Policy</h1>
-            <p className="legal__lead">Fitness Master Academy is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your personal information when you visit our website and use our services.</p>
-            <p>This website is owned and operated by <strong>Sneha Enterprises</strong>.</p>
+            <p className="legal__lead">{brand.ownerLegalName} is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your personal information when you visit our website and use our services.</p>
+            <p>This website is owned and operated by <strong>{brand.ownerLegalName}</strong>.</p>
             <p>By accessing and using our website, you agree to the terms of this Privacy Policy.</p>
 
             <h2>1. Information We Collect</h2>
@@ -51,14 +51,14 @@ export default function PrivacyPolicyPage() {
 
             <h2>9. Contact Us</h2>
             <p>
-              <strong>Fitness Master FM4 Health solutions private limited </strong><br />
+              <strong>{brand.ownerLegalName}</strong><br />
               Address: {brand.address}<br />
               Email: <a href={`mailto:${brand.email}`}>{brand.email}</a><br />
               Contact: <a href={`tel:${brand.phone}`}>{brand.phone}</a>
             </p>
 
             <p className="legal__sig">
-              Thank you for choosing Fitness Master Academy.<br />
+              Thank you for choosing {brand.ownerLegalName}.<br />
               We are committed to protecting your privacy and providing a secure online experience.
             </p>
           </article>
